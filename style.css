@@ -4,9 +4,32 @@
   padding: 0;
 }
 
+:root{
+  --tlo:#121418
+  --tlo2:#1c1f26  
+  --tlo3: #262a34;        /* cytaty, hover w tabeli */
+  --tekst: #e4e6eb;       /* główny tekst */
+  --naglowki: #ffffff;    /* h1, h2, h3 */
+  --tekst-slaby: #9ca3af; /* meta-data, stopka */
+  --ramka: #2d313b;       /* obramowania tabel i kart */
+  --akcent: #f59e0b;
+}
+
+body.lightmode{
+  --tlo: #f3f4f6;         /* jasnoszare tło strony */
+  --tlo2: #ffffff;        /* czysta biel dla kart, nagłówka i tabeli */
+  --tlo3: #e5e7eb;        /* lekko ciemniejszy szary dla cytatów i hovera */
+  --tekst: #1f2937;       /* ciemny grafit zamiast ostrej czerni */
+  --naglowki: #111827;    /* prawie czarny dla nagłówków */
+  --tekst-slaby: #4b5563; /* czytelny szary dla dat i stopki */
+  --ramka: #d1d5db;       /* delikatne szare linie */
+  --akcent: #d97706;
+}
+
+
 body {
   font-family: 'Roboto', sans-serif;
-  background-color: #121418;
+  background-color: var(--tlo);
   color: #e4e6eb;
   line-height: 1.6;
   display: flex;
@@ -15,7 +38,7 @@ body {
 }
 
 .main-header {
-  background-color: #1c1f26;
+  background-color: var(--tlo2);
   padding: 15px 30px;
   display: flex;
   justify-content: space-between;
@@ -47,7 +70,7 @@ body {
 .nav-links a:hover,
 .nav-links a.active {
   background-color: #f59e0b;
-  color: #121418;
+  color: var(--tlo);
 }
 
 .container {
@@ -79,7 +102,7 @@ p {
 }
 
 .news-article {
-  background-color: #1c1f26;
+  background-color: var(--tlo2);
   padding: 25px;
   border-radius: 8px;
   margin-bottom: 35px;
@@ -113,7 +136,7 @@ blockquote cite {
 table {
   width: 100%;
   border-collapse: collapse;
-  background-color: #1c1f26;
+  background-color: var(--tlo2);
   border-radius: 8px;
   overflow: hidden;
 }
@@ -126,7 +149,7 @@ th, td {
 
 th {
   background-color: #f59e0b;
-  color: #121418;
+  color: var(--tlo);
   font-weight: 700;
 }
 
@@ -143,7 +166,7 @@ tbody tr:hover {
 
 .filter-bar select {
   padding: 8px 12px;
-  background-color: #1c1f26;
+  background-color: var(--tlo2);
   color: #ffffff;
   border: 1px solid #f59e0b;
   border-radius: 4px;
@@ -157,7 +180,7 @@ tbody tr:hover {
 }
 
 .title {
-  background-color: #1c1f26;
+  background-color: var(--tlo2);
   border-radius: 8px;
   overflow: hidden;
   border: 1px solid #2d313b;
@@ -194,7 +217,7 @@ tbody tr:hover {
 
 .video-section {
   margin-top: 40px;
-  background-color: #1c1f26;
+  background-color: var(--tlo2);
   padding: 25px;
   border-radius: 8px;
 }
@@ -207,7 +230,7 @@ tbody tr:hover {
 }
 
 .contact-section {
-  background-color: #1c1f26;
+  background-color: var(--tlo2);
   padding: 25px;
   border-radius: 8px;
   max-width: 650px;
@@ -237,7 +260,7 @@ tbody tr:hover {
   padding: 10px 12px;
   border-radius: 4px;
   border: 1px solid #3f4451;
-  background-color: #121418;
+  background-color: var(--tlo);
   color: #ffffff;
   font-family: inherit;
   font-size: 1rem;
@@ -252,7 +275,7 @@ tbody tr:hover {
 
 .submit-btn {
   background-color: #f59e0b;
-  color: #121418;
+  color: var(--tlo);
   border: none;
   padding: 12px 20px;
   font-size: 1rem;
@@ -275,7 +298,7 @@ tbody tr:hover {
 }
 
 footer {
-  background-color: #1c1f26;
+  background-color: var(--tlo2);
   text-align: center;
   padding: 20px;
   border-top: 1px solid #2d313b;

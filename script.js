@@ -31,3 +31,14 @@ if (sparingForm) {
     sparingForm.reset();
   });
 }
+
+
+const button = document.getElementById(light-button)
+addEventListener('click',function(){
+  document.body.classList.toggle('lightmode')
+  if(document.body.classList.contains('lightmode')){
+    button.textContent = '🌙';
+  }else{
+    button.textContent = '☀️';
+  }
+});
