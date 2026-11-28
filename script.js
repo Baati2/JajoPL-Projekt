@@ -33,12 +33,14 @@ if (sparingForm) {
 }
 
 
-const button = document.getElementById(light-button)
-addEventListener('click',function(){
-  document.body.classList.toggle('lightmode')
+const button = document.getElementById('light-button');
+if(button){
+button.addEventListener('click',function ()  {
+  document.body.classList.toggle('lightmode');
   if(document.body.classList.contains('lightmode')){
     button.textContent = '🌙';
   }else{
     button.textContent = '☀️';
   }
 });
+}
