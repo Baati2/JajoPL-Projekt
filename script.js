@@ -8,7 +8,7 @@ if (roleFilter) {
     playerCards.forEach(function (card) {
       const cardRole = card.getAttribute('data-role');
 
-      if (selectedRole === 'wszyscy' || cardRole === selectedRole) {
+      if ((selectedRole === 'wszyscy' && cardRole != 'Legendy') || cardRole === selectedRole) {
         card.style.display = 'block';
       } else {
         card.style.display = 'none';
