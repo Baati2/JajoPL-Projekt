@@ -38,13 +38,23 @@ if (sparingForm) {
 
 
 const button = document.getElementById('light-button');
+
+if (localStorage.getItem('theme') === 'light') {
+  document.body.classList.add('lightmode');
+  if (button) {
+    button.textContent = '🌙';
+  }
+}
+
 if(button){
 button.addEventListener('click',function ()  {
   document.body.classList.toggle('lightmode');
   if(document.body.classList.contains('lightmode')){
     button.textContent = '🌙';
+    localStorage.setItem('theme', 'light');
   }else{
     button.textContent = '☀️';
+    localStorage.setItem('theme', 'DARK');
   }
 });
 }
