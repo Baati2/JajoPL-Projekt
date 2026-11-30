@@ -6,23 +6,23 @@
 
 :root{
   --tlo:#121418;
-  --tlo2:#1c1f26 ; 
-  --tlo3: #262a34;        /* cytaty, hover w tabeli */
-  --tekst: #e4e6eb;       /* główny tekst */
-  --naglowki: #ffffff;    /* h1, h2, h3 */
-  --tekst-slaby: #9ca3af; /* meta-data, stopka */
-  --ramka: #2d313b;       /* obramowania tabel i kart */
+  --tlo2:#1c1f26 ;
+  --tlo3: #262a34;
+  --tekst: #e4e6eb;
+  --naglowki: #ffffff;
+  --tekst-slaby: #9ca3af;
+  --ramka: #2d313b;
   --akcent: #f59e0b;
 }
 
 body.lightmode{
-  --tlo: #f3f4f6;         /* jasnoszare tło strony */
-  --tlo2: #ffffff;        /* czysta biel dla kart, nagłówka i tabeli */
-  --tlo3: #e5e7eb;        /* lekko ciemniejszy szary dla cytatów i hovera */
-  --tekst: #1f2937;       /* ciemny grafit zamiast ostrej czerni */
-  --naglowki: #111827;    /* prawie czarny dla nagłówków */
-  --tekst-slaby: #4b5563; /* czytelny szary dla dat i stopki */
-  --ramka: #d1d5db;       /* delikatne szare linie */
+  --tlo: #f3f4f6;
+  --tlo2: #ffffff;
+  --tlo3: #e5e7eb;
+  --tekst: #1f2937;
+  --naglowki: #111827;
+  --tekst-slaby: #4b5563;
+  --ramka: #d1d5db;
   --akcent: #d97706;
 }
 

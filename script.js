@@ -2,19 +2,23 @@ const roleFilter = document.getElementById('role-filter');
 const playerCards = document.querySelectorAll('.album .title');
 
 if (roleFilter) {
-  roleFilter.addEventListener('change', function () {
+  function filterPlayers() {
     const selectedRole = roleFilter.value;
 
     playerCards.forEach(function (card) {
       const cardRole = card.getAttribute('data-role');
 
-      if ((selectedRole === 'wszyscy' && cardRole != 'Legendy') || cardRole === selectedRole) {
+      if ((selectedRole === 'wszyscy' && cardRole !== 'Legendy') || cardRole === selectedRole) {
         card.style.display = 'block';
       } else {
         card.style.display = 'none';
       }
     });
-  });
+  }
+
+  roleFilter.addEventListener('change', filterPlayers);
+
+  filterPlayers();
 }
 
 const sparingForm = document.getElementById('sparing-form');
