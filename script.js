@@ -54,7 +54,7 @@ button.addEventListener('click',function ()  {
     localStorage.setItem('theme', 'light');
   }else{
     button.textContent = '☀️';
-    localStorage.setItem('theme', 'DARK');
+    localStorage.setItem('theme', 'dark');
   }
 });
 }
